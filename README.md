@@ -30,9 +30,9 @@ Node.js 20, Yarn 1 и отдельная локальная база PostgreSQL.
 ```bash
 yarn install --frozen-lockfile
 yarn prisma generate
-yarn prisma migrate deploy
+yarn prisma db push
 yarn build
 yarn start:dev
 ```
 
-API слушает `http://localhost:3954/api`. Для проверки используйте только придуманный аккаунт и приведённый пример задачи. Команда тестового набора: `yarn test --runInBand`.
+API слушает `http://localhost:3954/api`. В репозитории есть схема, но нет папки миграций: \`db push\` используйте только с новой локальной БД, не с рабочей базой. Для проверки используйте только придуманный аккаунт и приведённый пример задачи. Команда тестового набора: `yarn test --runInBand`.
